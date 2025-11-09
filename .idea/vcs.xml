@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/flutter_application_1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/flutter_application_2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/flutter_application_3/flutter_application_1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/flutter_application_4/statefulwidgetdemo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/flutter_application_6/using_db" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/flutter_application_7/google_firebase_demo" vcs="Git" />
+  </component>
+</project>
